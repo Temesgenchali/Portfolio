@@ -8,7 +8,7 @@ contactForm.addEventListener('submit', function (event) {
     submitBtn.textContent = 'Sending...';
     submitBtn.disabled = true;
 
-    emailjs.sendForm('service_wak5za1', 'template_une9arg', this)
+    emailjs.sendForm('service_wak5za1', 'template_w1nmdp2', this)
         .then(() => {
             alert('Message sent successfully!');
             contactForm.reset();
