@@ -1,4 +1,4 @@
-# Personal-Portfolio-
+# Portfolio-
 # 🚀 Temesgen Chali | Full-Stack Web Developer & AI Builder
 
 A modern, responsive personal developer portfolio built to showcase my projects, technical skills, and experience in full-stack web development and AI workflows.
